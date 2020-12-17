@@ -1,1 +1,1 @@
-.
+.![](https://github.com/JORGE-PINHEIRO/Puzzle_Amnesia/issues/1#issue-770066946)
